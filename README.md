@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f172a,100:2563eb&text=Marco%20Cambronero&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Backend%20%26%20Fullstack%20Engineer&descAlignY=58&descSize=18" alt="Marco Cambronero" width="100%" />
+<img src="type=waving&height=180&color=0:0f172a,100:2563eb&text=Marco%20Cambronero&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Backend%20%26%20Fullstack%20Engineer&descAlignY=58&descSize=18" alt="Marco Cambronero" width="100%" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=2563EB&center=true&vCenter=true&width=560&lines=APIs+seguras+y+escalables;Pasarelas+de+pago+%C2%B7+PCI+DSS+%C2%B7+tokenizaci%C3%B3n;Java+%C2%B7+Spring+Boot+%C2%B7+Node.js+%C2%B7+React;Cloud+%C2%B7+Docker+%C2%B7+CI%2FCD)](https://github.com/timaius07)
 
@@ -14,12 +14,12 @@
 
 ## 👋 Sobre mí
 
-Ingeniero de software con más de 6 años de experiencia construyendo **APIs y microservicios** para sistemas donde la seguridad y la confiabilidad importan: integración de pasarelas de pago, tokenización y cumplimiento **PCI DSS**. Me gusta llevar un servicio de la idea a producción: diseño, código, contenedores, despliegue automatizado y respaldos.
+Ingeniero de software con más de 6 años de experiencia construyendo **APIs y microservicios** para sistemas donde la seguridad y la confiabilidad importan: integración de pasarelas de pago, tokenización y cumplimiento **PCI DSS**. Me gusta llevar un servicio de una idea a un producto final: diseño, código, contenedores, despliegue automaticos y respaldos.
 
 - 🔧 Hoy trabajo con **Java / Spring Boot** y **Node.js / Express**, con **React** y **React Native** en el front
 - ☁️ Estudiando para **AWS Cloud Practitioner** y **Developer Associate**
 - 🧱 Construyendo una plataforma **multi-tenant** de comandas para restaurantes (ver abajo)
-- 📫 Hablemos de backend, pagos, arquitectura o cloud
+- 📫 Conocimientos en backend, para la implementacion de terceros de pagos, arquitectura y cloud
 
 ---
 
