@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="type=waving&height=180&color=0:0f172a,100:2563eb&text=Marco%20Cambronero&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Backend%20%26%20Fullstack%20Engineer&descAlignY=58&descSize=18" alt="Marco Cambronero" width="100%" />
+<img alt="Marco Cambronero" width="100%" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=2563EB&center=true&vCenter=true&width=560&lines=APIs+seguras+y+escalables;Pasarelas+de+pago+%C2%B7+PCI+DSS+%C2%B7+tokenizaci%C3%B3n;Java+%C2%B7+Spring+Boot+%C2%B7+Node.js+%C2%B7+React;Cloud+%C2%B7+Docker+%C2%B7+CI%2FCD)](https://github.com/timaius07)
 
