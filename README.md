@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img alt="Marco Cambronero" width="100%" />
+<h3>Marco Cambronero</h3>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=2563EB&center=true&vCenter=true&width=560&lines=APIs+seguras+y+escalables;Pasarelas+de+pago+%C2%B7+PCI+DSS+%C2%B7+tokenizaci%C3%B3n;Java+%C2%B7+Spring+Boot+%C2%B7+Node.js+%C2%B7+React;Cloud+%C2%B7+Docker+%C2%B7+CI%2FCD)](https://github.com/timaius07)
 
